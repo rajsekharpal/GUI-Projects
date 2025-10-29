@@ -1,0 +1,6 @@
+
+openpyxl
+xlwings
+xlrd
+xlswriter
+pandas
